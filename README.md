@@ -3,7 +3,7 @@
 An AI-powered knowledge companion chatbot for Kabankalan Catholic College (KCC) built with Django and MySQL/MariaDB. Ships with a Tabler-based dark/light UI, email-based authentication, a **KNIGHT** chat engine (Groq primary with Google Gemini fallback) grounded on a file-based KCC knowledge base, plus admin modules for announcements, support tickets and activity auditing.
 
 ## Developers
-
+    **MAMAW CODERS**
 - **Ghean De La Cruz**
 - **John Marie Alarcon**
 
